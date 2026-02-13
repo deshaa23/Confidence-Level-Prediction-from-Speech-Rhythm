@@ -1,0 +1,117 @@
+
+
+/* ---------- BACKGROUND ---------- */
+body {
+    background: linear-gradient(135deg, #d6e0f3, #c7def4);
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.block-container {
+    max-width: 1200px;
+    padding-top: 1.2rem;
+}
+
+/* ---------- TITLE ---------- */
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #1f2d3d;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #5d6d7e;
+    margin-bottom: 20px;
+}
+
+/* ---------- LEFT PANEL CARD ---------- */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+/* ---------- RIGHT DOCUMENT PANEL ---------- */
+.doc-box {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- CONFIDENCE STATES ---------- */
+.confidence-high {
+    background: #e6f7ef;
+    color: #166534;
+    padding: 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+}
+
+.confidence-medium {
+    background: #fff3cd;
+    color: #7d6608;
+    padding: 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+}
+
+.confidence-low {
+    background: #fdecea;
+    color: #7f1d1d;
+    padding: 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* ---------- HEADINGS ---------- */
+h2, h3 {
+    font-size: 20px;
+    color: #273746;
+    margin-bottom: 8px;
+}
+
+/* ---------- IMPROVEMENT TEXT ---------- */
+.improve-point {
+    font-size: 15px;
+    margin-bottom: 6px;
+    color: #2c3e50;
+}
+
+/* ---------- PROGRESS BAR ---------- */
+.stProgress > div > div > div {
+    background: linear-gradient(90deg, #4facfe, #00c6ff);
+}
+
+
+/* 🔥 REMOVE TOP BLANK SPACE IN COLUMNS */
+[data-testid="column"] > div:first-child {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* Remove extra spacing caused by Streamlit blocks */
+.block-container > div:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* 🔥 FORCE REMOVE TOP GAP ABOVE COLUMNS */
+[data-testid="column"] {
+    margin-top: -40px !important;
+}
+
+/* Extra safety for Streamlit layout wrapper */
+section.main > div {
+    padding-top: 0 !important;
+}
